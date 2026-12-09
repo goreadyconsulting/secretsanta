@@ -22,7 +22,7 @@ The gift budget is a maximum of ₹500. Participation is voluntary. Keep assignm
 - Save the Apps Script files and redeploy the existing web app as a new version (execute as the owner, access: Anyone). The existing /exec endpoint is already configured in the frontend.
 - Refresh the private spreadsheet and select **Secret Santa → Initialise database / activate PINs**. The script generates one unique four-digit PIN per roster entry and activates the login credentials. Re-running initialisation does not regenerate active PINs.
 - Distribute each participant's login ID and PIN privately from the PINs tab. Keep the spreadsheet restricted to the organiser.
-- Test sign-in, both participation paths, profile saving and sign-out before launch. Demo mode does not write to the database.
+- Test sign-in, both participation paths, profile saving and sign-out before launch.
 - Use **Event progress** to monitor responses. Run the final draw only after everyone has answered and every opted-in participant has saved a profile.
 
 ## Privacy
