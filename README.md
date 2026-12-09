@@ -8,11 +8,11 @@ A red festive team gift exchange, hosted on GitHub Pages with a private Google S
 
 1. Sign in with an assigned login ID and four-digit PIN.
 2. Choose Yes or No for the gift exchange.
-3. Yes: complete personal gift preferences, wishlist and unwanted gifts, then play the Christmas game while waiting for the draw.
-4. No: enjoy the game without filling out preferences or receiving a gift assignment.
+3. Count me in: save participation, then play the Christmas game while waiting for the draw.
+4. Just a game: enjoy the game without receiving a gift assignment.
 5. Return after the organiser runs the final draw to unwrap the assigned recipient.
 
-The gift budget is a maximum of ₹500. Participation is voluntary. Keep assignments secret and respect recipient preferences.
+The gift budget is a maximum of ₹500. Participation is voluntary. Keep assignments secret. Responses due 9 December 2026; exchange 16 December 2026.
 
 ## Organiser setup (PIN backend v3)
 
@@ -22,8 +22,8 @@ The gift budget is a maximum of ₹500. Participation is voluntary. Keep assignm
 - Save the Apps Script files and redeploy the existing web app as a new version (execute as the owner, access: Anyone). The existing /exec endpoint is already configured in the frontend.
 - Refresh the private spreadsheet and select **Secret Santa → Initialise database / activate PINs**. The script generates one unique four-digit PIN per roster entry and activates the login credentials. Re-running initialisation does not regenerate active PINs.
 - Distribute each participant's login ID and PIN privately from the PINs tab. Keep the spreadsheet restricted to the organiser.
-- Test sign-in, both participation paths, profile saving and sign-out before launch.
-- Use **Event progress** to monitor responses. Run the final draw only after everyone has answered and every opted-in participant has saved a profile.
+- Test sign-in, both participation paths, response saving and sign-out before launch.
+- Use **Event progress** to monitor responses. Run the final draw only after everyone has answered. Only opted-in names are drawn; no profile is required.
 
 ## Privacy
 
